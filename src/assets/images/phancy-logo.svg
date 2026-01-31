@@ -1,0 +1,10 @@
+<svg width="80" height="32" viewBox="0 0 80 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- 六边形图标 -->
+  <g transform="translate(0, 4)">
+    <path d="M12 2L20 7V17L12 22L4 17V7L12 2Z" fill="#1890ff"/>
+    <circle cx="12" cy="12" r="4" fill="white"/>
+  </g>
+  <!-- 范式文字 -->
+  <text x="26" y="18" font-family="Microsoft YaHei, sans-serif" font-size="13" font-weight="500" fill="#333">范式</text>
+  <text x="26" y="27" font-family="Arial, sans-serif" font-size="8" fill="#999">PHANCY</text>
+</svg>

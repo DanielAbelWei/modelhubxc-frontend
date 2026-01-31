@@ -1,0 +1,62 @@
+.header {
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+}
+
+.logoSection {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  height: 32px;
+}
+
+.divider {
+  color: #e8e8e8;
+  font-size: 20px;
+  font-weight: 300;
+}
+
+.phancyLogo {
+  height: 28px;
+}
+
+.menu {
+  border-bottom: none;
+  background: transparent;
+}
+
+.menu :global(.ant-menu-item) {
+  font-size: 15px;
+  color: #333;
+  padding: 0 20px;
+}
+
+.menu :global(.ant-menu-item-selected) {
+  color: #1890ff;
+  font-weight: 500;
+}
+
+.menu :global(.ant-menu-item-selected::after) {
+  border-bottom-width: 3px !important;
+  border-bottom-color: #1890ff !important;
+}
+
+.menu :global(.ant-menu-item:hover) {
+  color: #1890ff;
+}

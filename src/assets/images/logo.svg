@@ -1,0 +1,12 @@
+<svg width="140" height="32" viewBox="0 0 140 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- 立方体图标 -->
+  <g transform="translate(0, 2)">
+    <path d="M14 4L24 10V22L14 28L4 22V10L14 4Z" fill="#1890ff" fill-opacity="0.2"/>
+    <path d="M14 4L24 10L14 16L4 10L14 4Z" fill="#1890ff"/>
+    <path d="M14 16L24 10V22L14 28V16Z" fill="#1890ff" fill-opacity="0.7"/>
+    <path d="M14 16L4 10V22L14 28V16Z" fill="#1890ff" fill-opacity="0.4"/>
+  </g>
+  <!-- 信创模盒文字 -->
+  <text x="32" y="20" font-family="Microsoft YaHei, sans-serif" font-size="14" font-weight="600" fill="#333">信创模盒</text>
+  <text x="32" y="28" font-family="Arial, sans-serif" font-size="8" fill="#999">ModelHub XC</text>
+</svg>
